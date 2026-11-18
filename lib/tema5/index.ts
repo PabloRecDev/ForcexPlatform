@@ -1,0 +1,18 @@
+import type {FxBlock} from '../../components/ForcexThemeBlockPage';
+import {block5_1} from './content';
+import {block5_2} from './block5_2';
+import {block5_3} from './block5_3';
+import {block5_4} from './block5_4';
+import {block5_5} from './block5_5';
+import {block5_6} from './block5_6';
+import {block5_7} from './block5_7';
+import {block5_8} from './block5_8';
+import {block5_9} from './block5_9';
+import {block5_10} from './block5_10';
+import {block5_11} from './block5_11';
+import {block5_12} from './block5_12';
+import {block5_13} from './block5_13';
+import {block5_14} from './block5_14';
+const ordered=[block5_1,block5_2,block5_3,block5_4,block5_5,block5_6,block5_7,block5_8,block5_9,block5_10,block5_11,block5_12,block5_13,block5_14];
+export const tema5Blocks=ordered.map(b=>({id:b.id,title:b.short,meta:b.range,href:b.id==='5.1'?'/app/temario/tema-5':'/app/temario/tema-5/'+b.id.replace('.','-')}));
+export const tema5Content:Record<string,FxBlock>=Object.fromEntries(ordered.map(b=>[b.id,b]));

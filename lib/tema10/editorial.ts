@@ -1,0 +1,1 @@
+export const tema10Editorial={checkedOn:'2026-10-23',plannedStudyUnits:12,publishedStudyUnits:2,coverage:'Ley 39/2015, artículos 1–33',next:'10.3 · Actos administrativos: producción, motivación, eficacia, notificación, publicación, nulidad y anulabilidad (arts. 34–52)',academicQuestionCreation:'suspended; no questions added'};

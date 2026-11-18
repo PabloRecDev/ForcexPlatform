@@ -1,0 +1,15 @@
+import {foundations} from './foundations';
+import {defence} from './defence';
+import {initiation} from './initiation';
+import {investigation} from './investigation';
+import {evidence} from './evidence';
+import {testimony} from './testimony';
+import {detention} from './detention';
+import {search} from './search';
+import {habeas} from './habeas';
+import {judiciary} from './judiciary';
+import {police} from './police';
+import {victim} from './victim';
+export const tema9Ordered=[foundations,defence,initiation,investigation,evidence,testimony,detention,search,habeas,judiciary,police,victim];
+export const tema9Content=Object.fromEntries(tema9Ordered.map(b=>[b.id,b]));
+export const tema9Blocks=tema9Ordered.map(b=>({id:b.id,title:b.short,meta:b.range,href:b.id==='9.1'?'/app/temario/tema-9':`/app/temario/tema-9/${b.id.replace('.','-')}`}));
