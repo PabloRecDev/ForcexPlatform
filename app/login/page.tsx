@@ -76,12 +76,12 @@ function CampusPreview({ className }: { className?: string }) {
           </div>
           <div className="mt-3 grid grid-cols-3 gap-2">
             {[
-              [ListChecks, 'Tests'],
-              [BookOpen, 'Temario'],
-              [Target, 'Repaso'],
-            ].map(([Icon, label]) => (
+              { Icon: ListChecks, label: 'Tests' },
+              { Icon: BookOpen, label: 'Temario' },
+              { Icon: Target, label: 'Repaso' },
+            ].map(({ Icon, label }) => (
               <div
-                key={String(label)}
+                key={label}
                 className="rounded-lg border border-zinc-200 bg-white p-2 text-center shadow-fx"
               >
                 <Icon className="mx-auto size-3.5 text-zinc-700" />
